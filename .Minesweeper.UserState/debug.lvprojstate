@@ -1,0 +1,50 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Algorithm.lvlib:Check Selected Field.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1401"/>
+          <SignalUID value="734"/>
+          <SignalUID value="276"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="UI.lvlib:Main.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="3862"/>
+        </Generic>
+        <Smart>
+          <Probe signalUID="4457" menuID="-1" itemID="-1" path="C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\_probes\default\CtrlRefProbe.vi"/>
+        </Smart>
+      </Probes>
+    </VI>
+    <VI name="UI.lvlib:Send Right Clicked Index.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="340"/>
+          <SignalUID value="747"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
