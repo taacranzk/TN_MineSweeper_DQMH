@@ -1,0 +1,9 @@
+Third-Party Software
+
+This project uses the Delacor Queued Message Handler (DQMH)
+Framework developed by DQMH Consortium, LLC.
+
+The DQMH Framework is subject to its own license agreement.
+
+DQMH Framework License:
+https://dqmh.org/legal/framework-license/
